@@ -1,0 +1,860 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SDIHS</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            background-color: #FFFFFF;
+        }
+
+        header {
+            background: linear-gradient(to right, #142B4A, #244F80);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background: linear-gradient(to right, #142B4A, #D4AF37);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav li {
+            position: relative;
+        }
+
+        nav a {
+            display: block;
+            color: #FFFFFF;
+            text-decoration: none;
+            padding: 15px 20px;
+        }
+
+        nav a:hover {
+            background: linear-gradient(#D4AF37, #F3E5B0);
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background: linear-gradient(#244F80, #142B4A);
+            min-width: 160px;
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            padding: 12px;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .container {
+            display: flex;
+            min-height: 500px;
+        }
+
+        aside {
+            width: 200px;
+            padding: 20px;
+            background: linear-gradient(to bottom, #142B4A, #244F80);
+        }
+
+        aside a {
+            display: block;
+            color: #F3E5B0;
+            text-decoration: none;
+            padding: 12px;
+        }
+
+        aside a:hover {
+            background-color: #D4AF37;
+        }
+
+        main {
+            flex: 1;
+            padding: 30px;
+            background: linear-gradient(to bottom, #F3E5B0, #FFFFFF);
+        }
+
+        main h2 {
+            color: #142B4A;
+        }
+
+        footer {
+            background: linear-gradient(to right, #142B4A, #244F80);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Santa Domingo Integrated High School</h1>
+        <p>Barangay Santa Domingo, Santa Rosa City, Laguna</p>
+    </header>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <ul>
+
+            <li>
+                <a href="#" onclick="showHome(); return false;">HOME</a>
+            </li>
+
+            <li>
+                <a href="#" onclick="showGuide(); return false;">GUIDE</a>
+            </li>
+
+            <li>
+                <a href="#" onclick="showContent(); return false;">CONTENT</a>
+            </li>
+
+            <li>
+                <a href="#" onclick="showInformation(); return false;">INFORMATION</a>
+            </li>
+
+            <li class="dropdown">
+                <a href="#" onclick="return false;">ACTIVITIES</a>
+
+                <div class="dropdown-content">
+                    <a href="activity1.html">ACTIVITY 1</a>
+                    <a href="activity2.html">ACTIVITY 2</a>
+                    <a href="activity3.html">ACTIVITY 3</a>
+                    <a href="activity4.html">ACTIVITY 4</a>
+                    <a href="activity5.html">ACTIVITY 5</a>
+                   
+                </div>
+            </li>
+
+            <li>
+                <a href="#" onclick="showAssessment(); return false;">
+                    ASSESSMENT
+                </a>
+            </li>
+
+            <!-- NEW ENRICHMENT ACTIVITY -->
+
+            <li>
+                <a href="#" onclick="showEnrichment(); return false;">
+                    ENRICHMENT ACTIVITY
+                </a>
+            </li>
+
+            <li class="dropdown">
+                <a href="#" onclick="return false;">ABOUT</a>
+
+                <div class="dropdown-content">
+                    <a href="https://www.facebook.com/share/1EHwUAY6uD/" target="_blank">VINCE JAELORD LUNA</a>
+
+                    <a href="https://www.facebook.com/share/1815zKwqgA/" target="_blank">JIAN BENEDICT</a>
+
+                    <a href="https://www.facebook.com/share/1Kdkj7pSwd/" target="_blank">KAEDE LUMAGDA</a>
+
+                    <a href="https://www.facebook.com/share/1G6anq9GD1/" target="_blank">RENZ ARELLANO</a>
+                </div>
+            </li>
+
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTAINER -->
+
+    <div class="container">
+
+        <aside>
+            <h3 style="color:white;">LESSONS</h3>
+
+            <a href="#" onclick="showPage('objectives'); return false;">
+                PERFORMANCE STANDARD
+            </a>
+
+            <a href="#" onclick="showPage('legal'); return false;">
+                CONTENT STANDARD
+            </a>
+
+            <a href="#" onclick="showPage('references'); return false;">
+                LEARNING COMPETENCY
+            </a>
+
+            <a href="#" onclick="showPage('activities'); return false;">
+                REFERENCES
+            </a>
+        </aside>
+
+        <main id="content">
+
+            <h2>WELCOME TO!</h2>
+
+            <p>
+                TECHNOLOGY AND LIVELIHOOD EDUCATION
+                ICT Grade 9 and Grade 10 VISUAL ARTS
+            </p>
+
+        </main>
+
+    </div>
+
+    <footer>
+        <p>© Batang Santo likas na mabait, matalino, at aktibo! - 10-HALCON</p>
+        <p>All Rights Reserved.</p>
+    </footer>
+
+    <script>
+
+        /* GUIDE, CONTENT, AND INFORMATION */
+
+        function showGuide() {
+            document.getElementById("content").innerHTML = `
+                <h2>GUIDE</h2>
+                <h3>Welcome to Visual Arts 10!</h3>
+                <p>This guide will help learners understand the basic techniques and principles of drawing human faces, figures, and objects.</p>
+
+                <h3>Instructions for Learners:</h3>
+                <ol>
+                    <li>Read and understand each lesson before proceeding to the activities.</li>
+                    <li>Observe the examples and illustrations provided.</li>
+                    <li>Practice drawing different facial features and expressions.</li>
+                    <li>Apply the elements and principles of design in your drawings.</li>
+                    <li>Complete the activities and assessments to evaluate your learning.</li>
+                </ol>
+
+                <h3>Learning Tips:</h3>
+                <ul>
+                    <li>Start with simple shapes and outlines.</li>
+                    <li>Observe the correct proportions of the human face.</li>
+                    <li>Practice different facial expressions.</li>
+                    <li>Be creative and experiment with drawing techniques.</li>
+                </ul>
+            `;
+        }
+
+        function showContent() {
+            document.getElementById("content").innerHTML = `
+                <h2>CONTENT</h2>
+
+                <h3>Lesson 1: Elements and Principles of Design</h3>
+                <p>Elements: Line, shape, form, color, value, texture, and space.</p>
+                <p>Principles: Balance, contrast, emphasis, rhythm, pattern, proportion, and unity.</p>
+
+                <h3>Lesson 2: Types of Illustrations</h3>
+                <ul>
+                    <li>Realistic Illustration</li>
+                    <li>Cartoon Illustration</li>
+                    <li>Stylized Illustration</li>
+                    <li>Digital Illustration</li>
+                    <li>Traditional Illustration</li>
+                </ul>
+
+                <h3>Lesson 3: Drawing Enhancement Techniques</h3>
+                <ul>
+                    <li>Shading</li>
+                    <li>Hatching</li>
+                    <li>Cross-hatching</li>
+                    <li>Blending</li>
+                    <li>Outlining</li>
+                    <li>Highlighting</li>
+                </ul>
+
+                <h3>Lesson 4: Human Face Proportions</h3>
+                <ul>
+                    <li>Basic structure of the human face</li>
+                    <li>Placement of the eyes, nose, mouth, and ears</li>
+                    <li>Facial symmetry and proportions</li>
+                </ul>
+
+                <h3>Lesson 5: Facial Expressions</h3>
+                <ul>
+                    <li>Happiness</li>
+                    <li>Sadness</li>
+                    <li>Anger</li>
+                    <li>Surprise</li>
+                    <li>Fear</li>
+                    <li>Disgust</li>
+                </ul>
+
+                <h3>Lesson 6: Movement and Simple Animation</h3>
+                <ul>
+                    <li>Understanding movement in drawings</li>
+                    <li>Creating simple figures and objects</li>
+                    <li>Drawing sequences and basic animation techniques</li>
+                </ul>
+            `;
+        }
+
+        function showInformation() {
+            document.getElementById("content").innerHTML = `
+                <h2>INFORMATION</h2>
+
+                <h3>What is Visual Arts?</h3>
+                <p>Visual Arts is a form of artistic expression that uses images, drawings, colors, shapes, and other visual elements to communicate ideas, emotions, and experiences. It allows people to express their creativity and imagination through different forms of artwork. Examples include drawing, painting, illustration, sculpture, photography, and digital art.</p>
+
+                <h3>Elements and Principles of Design</h3>
+                <p>Elements of art are the basic components used to create visual compositions. These include line, shape, form, color, value, texture, and space. Artists combine these elements using principles of design such as balance, contrast, emphasis, rhythm, pattern, proportion, and unity. Together, they help create organized, meaningful, and visually appealing artworks.</p>
+
+                <h3>Types of Illustrations</h3>
+                <p>Illustration is the use of drawings and images to explain information, represent ideas, or tell stories. Realistic illustrations show subjects with lifelike details, while cartoon illustrations use simplified and exaggerated features. Stylized illustrations have unique artistic appearances, digital illustrations are created using electronic devices, and traditional illustrations are made using physical materials such as pencils, pens, and paints.</p>
+
+                <h3>Drawing Enhancement Techniques</h3>
+                <p>Drawing enhancement techniques improve the appearance and details of an artwork. Shading creates the appearance of light and darkness, hatching uses parallel lines to produce shadows, and cross-hatching uses intersecting lines to create darker tones. Blending creates smooth transitions between shades, outlining defines the edges of objects, and highlighting emphasizes areas that receive light.</p>
+
+                <h3>Human Face Proportions</h3>
+                <p>Human face proportions refer to the size, position, and relationship of facial features. These include the eyes, eyebrows, nose, mouth, ears, and overall shape of the head. Artists often use basic shapes and guidelines to arrange facial features. Understanding proportions helps create balanced and recognizable portraits while allowing artists to represent the natural differences in people's faces.</p>
+
+                <h3>Facial Expressions and Emotions</h3>
+                <p>Facial expressions are visual representations of emotions through changes in the eyes, eyebrows, and mouth. Happiness, sadness, anger, surprise, fear, and disgust are examples of emotions that can be illustrated through facial features. Artists use these expressions to communicate feelings, develop characters, and make their drawings more meaningful and expressive.</p>
+
+                <h3>Movement and Simple Animation</h3>
+                <p>Movement in drawing refers to the way artists represent action and direction in an image. Lines, body positions, and repeated forms can create the impression of movement. Animation uses a sequence of images with slight changes in position or appearance. When these images are presented one after another, they create the illusion that a character or object is moving.</p>
+
+                <h3>Importance of Visual Arts</h3>
+                <p>Visual Arts is important because it provides people with a creative way to communicate and express themselves. It develops imagination, appreciation of beauty, and understanding of different cultures and experiences. Visual Arts is also widely used in education, entertainment, advertising, architecture, graphic design, and digital media. Through art, people can share messages and ideas that can be understood through visual communication.</p>
+            `;
+        }
+
+        /* LESSON PAGES */
+
+        var pages = {
+
+            objectives: `
+                <h2>PERFORMANCE STANDARD</h2>
+                <p>The learners apply the design principles and drawing techniques to draw a human face through simple drawings-based animation.</p>
+            `,
+
+            legal: `
+                <h2>CONTENT STANDARD</h2>
+                <p>Demonstrate an understanding of the elements and principles of design, types of illustrations, drawing enhancement techniques, proportion, expression, and movements as applied in drawing human faces.</p>
+            `,
+
+            references: `
+                <h2>LEARNING COMPETENCY</h2>
+                <p>Draw simple figures and objects by applying the elements and principles of design.</p>
+            `,
+
+            activities: `
+                <h2>REFERENCES</h2>
+
+                <h3>Educational References for Visual Arts 10</h3>
+
+                <p>The following educational materials and resources provide additional information about the elements and principles of art, drawing techniques, illustration, and other concepts discussed in this learning material.</p>
+
+                <h3>1. National Gallery of Art</h3>
+                <p>This resource discusses the basic elements of art, including line, shape, form, color, and texture. It provides educational explanations and examples that support the discussion of elements of design.</p>
+                <p><a href="https://www.nga.gov/educational-resources/elements-art" target="_blank">The Elements of Art - National Gallery of Art</a></p>
+
+                <h3>2. National Gallery of Art - Explore the Basics of Drawing</h3>
+                <p>This educational resource explains different drawing methods, including gesture drawing, contour drawing, hatching, and cross-hatching. It supports the topics about drawing enhancement techniques.</p>
+                <p><a href="https://www.nga.gov/educational-resources/explore-basics-drawing" target="_blank">Explore the Basics of Drawing</a></p>
+
+                <h3>3. J. Paul Getty Museum - Understanding Formal Analysis</h3>
+                <p>This material explains the elements of art and principles of design, including balance, emphasis, movement, pattern, proportion, rhythm, and unity. It provides additional information about how artists organize and combine visual elements in their work.</p>
+                <p><a href="https://www.getty.edu/education/teachers/classroom_resources/formal_analysis.html" target="_blank">Understanding Formal Analysis - Getty Education</a></p>
+
+                <h3>4. J. Paul Getty Museum - Principles of Design</h3>
+                <p>This educational worksheet discusses the principles of design and how they are applied in creating balanced and organized artworks.</p>
+                <p><a href="https://www.getty.edu/education/for_teachers/curricula/landscapes/downloads/worksheet03.pdf" target="_blank">Principles of Design - Getty Museum</a></p>
+
+                <h3>5. Department of Education</h3>
+                <p>The Department of Education provides curriculum guides and learning materials that support the teaching of arts and other subjects in Philippine schools.</p>
+                <p><a href="https://www.deped.gov.ph/" target="_blank">Department of Education - Official Website</a></p>
+
+                <h3>Use of References</h3>
+                <p>These resources serve as supplementary reading materials for the Visual Arts lessons presented on this website. They provide further explanations, examples, and educational information related to the different topics discussed.</p>
+            `
+
+        };
+
+        function showPage(page) {
+            document.getElementById("content").innerHTML = pages[page];
+        }
+
+        function showHome() {
+            document.getElementById("content").innerHTML = `
+                <h2>WELCOME TO!</h2>
+                <p>TECHNOLOGY AND LIVELIHOOD EDUCATION ICT Grade 9 AND Grade 10 VISUAL ARTS</p>
+            `;
+        }
+
+        /* INTERNAL ACTIVITIES */
+
+        function showActivity(number) {
+
+            document.getElementById("content").innerHTML = `
+                <h2>ACTIVITY ${number}</h2>
+                <h3>Visual Arts 10</h3>
+                <p>Activity ${number} content will be displayed here.</p>
+            `;
+
+        }
+
+        /* INTERNAL ABOUT SECTION */
+
+        function showAbout(name) {
+
+            document.getElementById("content").innerHTML = `
+                <h2>ABOUT</h2>
+                <h3>${name}</h3>
+                <p>Grade 10 - HALCON</p>
+                <p>Santa Domingo Integrated High School</p>
+            `;
+
+        }
+
+        /* ENRICHMENT ACTIVITY */
+
+        function showEnrichment() {
+
+            document.getElementById("content").innerHTML = `
+
+                <h2>ENRICHMENT ACTIVITY</h2>
+
+                <h3>Creative Challenge: My Own Animated Character</h3>
+
+                <p>
+                    In this enrichment activity, you will create your own
+                    illustrated character and demonstrate your creativity
+                    through facial expressions, proper proportions, shading,
+                    and simple animation.
+                </p>
+
+                <h3>Activity Description</h3>
+
+                <p>
+                    Design an original character inspired by your imagination.
+                    Your character can be a human, fictional personality, or
+                    cartoon character. Create different facial expressions
+                    and show how your character changes its appearance
+                    through a sequence of drawings.
+                </p>
+
+                <h3>Materials Needed</h3>
+
+                <ul>
+                    <li>Bond paper or sketchbook</li>
+                    <li>Pencil and eraser</li>
+                    <li>Ruler</li>
+                    <li>Colored pencils or crayons</li>
+                    <li>Black pen or marker</li>
+                </ul>
+
+                <h3>Instructions</h3>
+
+                <ol>
+                    <li>
+                        Think of an original character that you want to draw.
+                    </li>
+
+                    <li>
+                        Sketch the basic shape of the head and establish
+                        the proper proportions of the face.
+                    </li>
+
+                    <li>
+                        Draw the eyes, nose, mouth, eyebrows, and other
+                        facial features.
+                    </li>
+
+                    <li>
+                        Create four different facial expressions:
+                        happiness, sadness, anger, and surprise.
+                    </li>
+
+                    <li>
+                        Apply shading, highlighting, and other drawing
+                        techniques to improve your illustrations.
+                    </li>
+
+                    <li>
+                        Arrange your four drawings in sequence to demonstrate
+                        a simple change in facial expression.
+                    </li>
+
+                    <li>
+                        Add colors and final details to make your character
+                        more creative and presentable.
+                    </li>
+                </ol>
+
+                <h3>Creative Output</h3>
+<p>Your final output should contain:</p>
+
+<ul>
+    <li>One original character design.</li>
+    <li>Four drawings showing different facial expressions.</li>
+    <li>Proper facial proportions and details.</li>
+    <li>Visible application of shading and coloring techniques.</li>
+    <li>A sequence showing the character changing expressions.</li>
+</ul>
+
+<h3>Additional Challenge</h3>
+
+<p>
+    If you want to explore your creativity further, create
+    a short comic strip using your character. Include
+    dialogue, different facial expressions, and simple
+    movements to make your character more interesting.
+</p>
+
+<h3>Presentation</h3>
+
+<p>
+    Keep your drawings neat and organized. Present your
+    finished character design and expression sequence
+    on one sheet or in your sketchbook. Be creative
+    and make your own unique artistic style!
+</p>
+
+`;
+
+}
+
+/* VISUAL ARTS 10 QUIZ QUESTIONS */
+
+const questions = [
+
+    {
+        question: "1. An artist uses different shades of blue to create depth and dimension in a drawing. Which element of art is being emphasized?",
+        answers: [
+            "Texture",
+            "Value",
+            "Shape",
+            "Space"
+        ],
+        correct: 1
+    },
+
+    {
+        question: "2. A drawing places the main subject in the center while distributing visual weight equally on both sides. What principle of design is demonstrated?",
+        answers: [
+            "Contrast",
+            "Emphasis",
+            "Symmetrical Balance",
+            "Rhythm"
+        ],
+        correct: 2
+    },
+
+    {
+        question: "3. Which illustration style changes the proportions of real-life subjects to create exaggerated and imaginative appearances?",
+        answers: [
+            "Realistic Illustration",
+            "Stylized Illustration",
+            "Traditional Illustration",
+            "Technical Illustration"
+        ],
+        correct: 1
+    },
+
+    {
+        question: "4. An artist creates shadows by drawing a series of parallel lines close together. Which technique is used?",
+        answers: [
+            "Blending",
+            "Highlighting",
+            "Hatching",
+            "Outlining"
+        ],
+        correct: 2
+    },
+
+    {
+        question: "5. Why is proper proportion important when drawing a human face?",
+        answers: [
+            "It makes the drawing more colorful.",
+            "It helps maintain realistic relationships between facial features.",
+            "It removes the need for shading.",
+            "It makes every facial feature identical."
+        ],
+        correct: 1
+    },
+
+    {
+        question: "6. Which technique creates darker shadows by layering intersecting sets of lines?",
+        answers: [
+            "Cross-hatching",
+            "Blending",
+            "Highlighting",
+            "Outlining"
+        ],
+        correct: 0
+    },
+
+    {
+        question: "7. An artist makes the eyes, eyebrows, and mouth appear different to communicate strong emotions. What aspect of drawing is being applied?",
+        answers: [
+            "Facial Proportion",
+            "Facial Expression",
+            "Perspective",
+            "Symmetry"
+        ],
+        correct: 1
+    },
+
+    {
+        question: "8. Which principle of design makes one part of an artwork attract the viewer's attention more than the other elements?",
+        answers: [
+            "Pattern",
+            "Unity",
+            "Emphasis",
+            "Rhythm"
+        ],
+        correct: 2
+    },
+
+    {
+        question: "9. In simple animation, why are multiple drawings created in sequence with slight changes in position?",
+        answers: [
+            "To create the illusion of movement.",
+            "To improve the texture of the paper.",
+            "To make the drawings symmetrical.",
+            "To remove unnecessary details."
+        ],
+        correct: 0
+    },
+
+    {
+        question: "10. An artist combines proportion, shading, facial expression, and movement to create a convincing animated character. What does this demonstrate?",
+        answers: [
+            "Memorization of art terms only.",
+            "Application of different visual art principles and techniques.",
+            "Use of only traditional illustration.",
+            "Avoidance of creative techniques."
+        ],
+        correct: 1
+    }
+
+];
+
+/* QUIZ VARIABLES */
+
+let currentQuestion = 0;
+let score = 0;
+let answered = false;
+
+/* OPEN ASSESSMENT */
+
+function showAssessment() {
+
+    document.getElementById("content").innerHTML = `
+
+        <div class="quiz-container">
+
+            <h2>SDIHS ONLINE ASSESSMENT</h2>
+
+            <p class="quiz-info">
+                ICT AND VISUAL ARTS
+            </p>
+
+            <p class="quiz-info">
+                Choose the correct answer for every question.
+            </p>
+
+            <div class="progress-bar">
+                <div id="progressFill" class="progress-fill"></div>
+            </div>
+
+            <p id="progress"></p>
+
+            <div id="quiz">
+
+                <div id="question" class="question"></div>
+
+                <div id="answers"></div>
+
+                <p id="feedback" class="feedback"></p>
+
+                <button id="next" class="next-btn"
+                    onclick="nextQuestion()" hidden>
+                    NEXT QUESTION
+                </button>
+
+            </div>
+
+            <div id="result" class="score-result"></div>
+
+        </div>
+
+    `;
+
+    currentQuestion = 0;
+    score = 0;
+
+    loadQuestion();
+
+}
+
+/* LOAD QUESTION */
+
+function loadQuestion() {
+
+    answered = false;
+
+    document.getElementById("feedback").innerHTML = "";
+    document.getElementById("next").hidden = true;
+
+    document.getElementById("progress").innerHTML =
+        "Question " + (currentQuestion + 1) +
+        " of " + questions.length;
+
+    document.getElementById("progressFill").style.width =
+        (currentQuestion / questions.length * 100) + "%";
+
+    document.getElementById("question").textContent =
+        questions[currentQuestion].question;
+
+    const answersDiv = document.getElementById("answers");
+
+    answersDiv.innerHTML = "";
+
+    questions[currentQuestion].answers.forEach((answer, index) => {
+
+        let button = document.createElement("button");
+
+        button.textContent =
+            String.fromCharCode(65 + index) + ". " + answer;
+
+        button.className = "answer-btn";
+
+        button.onclick = function() {
+            checkAnswer(index, button);
+        };
+
+        answersDiv.appendChild(button);
+
+    });
+
+}
+
+/* CHECK ANSWER */
+
+function checkAnswer(selected, selectedButton) {
+
+    if (answered) return;
+
+    answered = true;
+
+    const correct = questions[currentQuestion].correct;
+
+    const buttons = document.querySelectorAll(".answer-btn");
+
+    buttons.forEach((button, index) => {
+
+        button.disabled = true;
+
+        if (index === correct) {
+            button.classList.add("correct");
+        }
+
+    });
+
+    if (selected === correct) {
+
+        score++;
+
+        document.getElementById("feedback").textContent =
+            "CORRECT! Excellent work!";
+
+        document.getElementById("feedback").style.color = "green";
+
+    } else {
+
+        selectedButton.classList.add("wrong");
+
+        document.getElementById("feedback").textContent =
+            "INCORRECT! The correct answer is " +
+            questions[currentQuestion].answers[correct] + ".";
+
+        document.getElementById("feedback").style.color = "red";
+
+    }
+
+    document.getElementById("next").hidden = false;
+
+    if (currentQuestion === questions.length - 1) {
+        document.getElementById("next").textContent = "SEE RESULTS";
+    }
+
+}
+
+/* NEXT QUESTION */
+
+function nextQuestion() {
+
+    currentQuestion++;
+
+    if (currentQuestion < questions.length) {
+
+        loadQuestion();
+
+    } else {
+
+        showResult();
+
+    }
+
+}
+
+/* FINAL SCORE */
+
+function showResult() {
+
+    document.getElementById("quiz").style.display = "none";
+
+    document.getElementById("progress").textContent =
+        "Assessment completed!";
+
+    document.getElementById("progressFill").style.width = "100%";
+
+    let percentage = Math.round(
+        (score / questions.length) * 100
+    );
+
+    let message = percentage >= 80
+        ? "Excellent work! Keep it up!"
+        : percentage >= 50
+        ? "Good effort! Keep practicing!"
+        : "Keep studying. You can do better!";
+
+    document.getElementById("result").innerHTML = `
+
+        <h2>QUIZ COMPLETED!</h2>
+
+        <h1>${score} / ${questions.length}</h1>
+
+        <h3>Your Score: ${percentage}%</h3>
+
+        <p>${message}</p>
+
+        <button class="retake-btn" onclick="showAssessment()">
+            RETAKE QUIZ
+        </button>
+
+        <br><br>
+
+        <button class="retake-btn" onclick="showHome()">
+            BACK TO HOME
+        </button>
+
+    `;
+
+}
+
+</script>
+
+</body>
+</html>
